@@ -1,0 +1,31 @@
+{
+    "name": "sumanraaj/user-discounts",
+    "type": "library",
+    "description": "Laravel package for re-use for user level Discounts",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^10.0|^11.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "UserDiscounts\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+        "UserDiscounts\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "UserDiscounts\\DiscountServiceProvider"
+            ]
+        }
+    }
+}
